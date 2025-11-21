@@ -5,7 +5,7 @@ const authRoute = require('./router/auth-router');
 const contactRoute = require("./router/contact-router");
 const app = express();
 const connectDb = require('./utils/db');
-const errorMiddleware = require("./middlewares/error-middlewares");
+const errorMiddleware = require("./middlewares/error-middlewares")
 
 //Mount the router: To use the router in your main Express app, you can "mount" it at a specific URL prefix
 
